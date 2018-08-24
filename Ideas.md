@@ -11,7 +11,7 @@ Could have different types of master agent depending on the resources available:
 The agent can be run through the command tool similar to docker 
 A composer tool can be created to run multiple agents
 
-This agent ar stand alone an can recieve parameters
+This agent are stand alone script and can recieve parameters. The idea is that the tool will provide the necesary context to cominucate as a specifi user and any other necesary wraper
 
 ## With libraries
 Should create libraris to execute an agentfrom any code base. Example:
