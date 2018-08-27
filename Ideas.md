@@ -19,6 +19,6 @@ Should create libraris to execute an agentfrom any code base. Example:
 * Java lib from a server 
 
 ## TODO
-* Need to define the communication protocol
+* Need to define the communication protocol (gRPC? with a defined methods)
 
 
