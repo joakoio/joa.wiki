@@ -18,4 +18,7 @@ Should create libraris to execute an agentfrom any code base. Example:
 * Kotlin from android
 * Java lib from a server 
 
+## TODO
+* Need to define the communication protocol
+
 
